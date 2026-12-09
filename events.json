@@ -1,0 +1,16 @@
+{
+    "s1203": {
+        "title": "python program",
+        "date": "2026-12-28",
+        "capacity": 30,
+        "organizer": "peak craft",
+        "registrations": {
+            "s123": {
+                "name": "Ephrem Feleke",
+                "date": "2026-12-09",
+                "department": "computer science",
+                "attendance": false
+            }
+        }
+    }
+}
