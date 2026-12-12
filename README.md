@@ -1,84 +1,161 @@
-Even Number Checker
+  Campus Event Management System
 
-A beginner-friendly Python project that checks whether a given integer is even or odd.
+A Python-based, command-line application designed to manage campus events, student registrations, and attendance tracking. The system allows organizers to create events, manage participants, monitor available seats, and generate event statistics while storing data persistently in a JSON file.
 
-About the Project
+  Project Overview
 
-The Even Number Checker is a simple command-line application developed using Python. It helps users understand how to work with numbers, conditional statements, and the modulo ("%") operator.
+The Campus Event Management System simplifies the process of organizing and managing university events. It provides a structured way to handle event information and student participation through a simple interactive command-line interface.
 
-Features
+The application uses Python dictionaries for data management and JSON for persistent storage, ensuring that event information remains available even after the program is closed.
 
-- Accepts an integer from the user.
-- Checks whether the number is even or odd.
-- Displays the result in the terminal.
-- Simple and easy-to-use interface.
+  Features
 
-Technologies Used
+Create Events: Create new campus events with unique IDs, titles, dates, capacities, and organizer information.
 
-- Programming Language: Python 3
-- Concepts: Variables, user input, conditional statements, and modulo operator.
+View All Events: Display all available events, registered students, and remaining seats.
 
-Requirements
+Student Registration: Register students for existing events using their unique student IDs.
 
-- Python 3 installed on your device.
-- A terminal or command-line application.
+View Participants: Display registered students, their departments, registration dates, and attendance status.
 
-Installation and Setup
+Cancel Registration: Remove student registrations when attendance has not yet been recorded.
 
-1. Clone this repository:
-   
-   git clone https://github.com/dynamite7551/even-number-project.git
+Attendance Tracking: Mark registered students as present.
 
-2. Enter the project directory:
-   
-   cd even-number-project
+Event Statistics: View registration numbers, attendance records, available seats, and remaining capacity.
 
-3. Run the Python program:
-   
-   python main.py
+Data Persistence: Automatically save and load event information using JSON.
 
-Example
+Input Validation: Handle invalid dates, duplicate IDs, empty inputs, and invalid capacity values.
 
-Input:
+Safe File Saving: Use temporary files and os.replace() to reduce the risk of losing existing data during saving.
 
-Enter a number: 10
+  Technologies Used
 
-Output:
+TechnologyPurposePython 3Main programming languageJSONData storagedatetimeEvent date validation and registration datesosFile management and safe data replacement 
 
-10 is an even number.
+  Project Structure
 
-Another example:
+Campus-Event-Management/ │ ├── main.py # Main application ├── events.json # Automatically generated data file └── README.md # Project documentation 
 
-Enter a number: 7
-7 is an odd number.
+Note: events.json is created automatically when the application saves event information for the first time.
 
-What I Learned
+  Installation and Setup
 
-Through this project, I practiced:
+1. Clone the Repository
 
-- Taking input from users.
-- Working with integer data types.
-- Using conditional statements ("if" and "else").
-- Using the modulo operator ("%").
-- Running Python programs from the terminal.
-- Managing projects with Git and GitHub.
+git clone https://github.com/YOUR-USERNAME/Campus-Event-Management.git 
 
-Project Structure
+2. Navigate to the Project Directory
 
-even-number-project/
-│
-├── main.py
-└── README.md
+cd Campus-Event-Management 
 
-Author
+3. Run the Application
+
+python main.py 
+
+No external Python packages are required. The project uses Python's built-in libraries.
+
+  How to Use
+
+After running the application, an interactive menu will appear:
+
+========================== CAMPUS EVENT MANAGEMENT ========================== 1. Create event 2. View all events 3. Register student 4. View participants 5. Cancel registration 6. Mark attendance 7. View event statistics 8. Save and exit Please choose an option: 
+
+Select an option by entering its corresponding number.
+
+Example Workflow
+
+Create a new campus event.
+
+View all available events.
+
+Register students using their student IDs.
+
+View the list of registered participants.
+
+Mark student attendance when the event takes place.
+
+Check event statistics to monitor participation.
+
+Save your data and exit.
+
+ Data Storage
+
+The application stores information in events.json.
+
+Each event contains:
+
+Event title
+
+Event date
+
+Maximum capacity
+
+Organizer name
+
+Student registrations
+
+Each student registration contains:
+
+Student ID
+
+Student name
+
+Department
+
+Registration date
+
+Attendance status
+
+This structure makes it possible to retrieve and update event information without losing previously saved records.
+
+  Learning Objectives
+
+This project was developed to practice and strengthen fundamental Python programming concepts, including:
+
+Functions and modular programming
+
+Dictionaries and nested data structures
+
+Loops and conditional statements
+
+Input validation and exception handling
+
+File handling
+
+JSON serialization and deserialization
+
+Date and time operations
+
+Data management and application logic
+
+   Future Improvements
+
+Potential improvements for future versions include:
+
+Graphical user interface (GUI).
+
+Database integration using SQLite.
+
+User authentication and role-based access.
+
+Event editing and deletion.
+
+Search and filter functionality.
+
+Exporting participant lists and reports.
+
+Web-based event management system.
+
+  Developer
 
 Ephrem Feleke
 
-Computer Science Student | Python Programmer
+Computer Science Student | Python Developer
 
-GitHub: "@dynamite7551" (https://github.com/dynamite7551)
+GitHub: @dynamite7551
 
----
+Built as a Python programming project to explore practical software development and problem-solving.
 
-This project was created as part of my journey to improve my Python programming skills and become a software developer.
 
